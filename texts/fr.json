@@ -1,0 +1,10 @@
+{
+  "login.prompt": "Connexion",
+  "app.load": "Centre d'applications",
+  "app.load.UserInput": "Entrez l'ID de votre application ici",
+  "app.load.InvalidInput": "L'ID que vous avez saisi n'est pas valide",
+  "app.load.Unofficial": "Cette application n'est peut-être pas officielle. Faites-vous confiance à %s ? (ON)",
+  "app.load.Success": "L'application a été chargée avec succès",
+  "interpreter.yes": "Oui",
+  "interpreter.no": "Non"
+}
