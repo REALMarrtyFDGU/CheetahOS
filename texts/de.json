@@ -1,0 +1,10 @@
+{
+  "login.prompt": "Anmelden",
+  "app.load": "App-Center",
+  "app.load.UserInput": "Geben Sie hier Ihre App-ID ein",
+  "app.load.InvalidInput": "Die eingegebene ID ist ungültig",
+  "app.load.Unofficial": "Diese App ist möglicherweise nicht offiziell. Vertrauen Sie %s? (JN)",
+  "app.load.Success": "Die App wurde erfolgreich geladen",
+  "interpreter.yes": "Ja",
+  "interpreter.no": "Nein"
+}
