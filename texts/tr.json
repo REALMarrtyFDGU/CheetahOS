@@ -1,0 +1,10 @@
+{
+  "login.prompt":"Login",
+  "app.load":"App Centre",
+  "app.load.UserInput":"Enter your app ID here",
+  "app.load.InvalidInput":"The ID you entered in is invalid",
+  "app.load.Unofficial":"This app may not be official. Do you trust %s? (EH)",
+  "app.load.Success":"The app loaded successfully",
+  "interpreter.yes":"Evet",
+  "interpreter.no":"Hayır",
+}
