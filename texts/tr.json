@@ -6,5 +6,5 @@
   "app.load.Unofficial":"This app may not be official. Do you trust %s? (EH)",
   "app.load.Success":"The app loaded successfully",
   "interpreter.yes":"Evet",
-  "interpreter.no":"Hayır",
+  "interpreter.no":"Hayır"
 }
