@@ -1,0 +1,10 @@
+{
+  "login.prompt":"Inloggen",
+  "app.load":"App Centrum",
+  "app.load.UserInput":"Voer uw app ID hier in",
+  "app.load.InvalidInput":"De app ID die uw heeft ingevoerd is incorrect",
+  "app.load.Unofficial":"Deze app is misschien niet officieël. Vertrouwt uw %s? (JN)",
+  "app.load.Success":"De app is successvol geladen",
+  "interpreter.yes":"Ja",
+  "interpreter.no":"Nee"
+}
